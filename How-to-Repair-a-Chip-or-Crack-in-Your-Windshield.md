@@ -13,7 +13,7 @@ Also, in the event that you imagine that chips and breaks do not merit the time 
 
 Note: Repairing chips or splits that are legitimately in the driver's line of vision isn't suggested. Indeed, even the smoothest of windshield fixes will mutilate the glass and can hinder your vision. 
 
-##02. Distinguish the Chip or Crack
+## 02. Distinguish the Chip or Crack
 
 The simplicity of fix and by and large outcomes will rely upon the extent of the flaw, yet in addition whether it's a chip or a split. 
 
@@ -25,7 +25,7 @@ Breaks are somewhat trickier. A break shorter than 3 inches ought to be sensible
 
 Remember that there are diverse sorts of chips and splits: star breaks, bull's eyes, cavities, horseshoes, creepy crawly splits, blossoms, gouges, and that's only the tip of the iceberg. You can locate a decent diagram of the principle development types at Cracked Windshield Laws. 
 
-##03. Clean Your Windshield
+## 03. Clean Your Windshield
 
 Since your objective here is to restore your windshield to its most clear, cleanest state, you'll need to ensure there's no soil or glass trash in the chip zone. 
 
@@ -33,7 +33,7 @@ Begin by utilizing a pushpin, security stick, or a comparative item and delicate
 
 You'll need to ensure your windshield is dry just as spotless before you begin. Utilize a hair dryer in the event that you have to dry your windshield rapidly. In a perfect world, you'll need your windshield to be about room temperature. 
 
-##04. Pursue Your Kit's Directions
+## 04. Pursue Your Kit's Directions
 
 Fixing chips and breaks in your windshield isn't simple enough that family things will work. Fortunately, there are a large number of windshield fix units available, and a decent one will by and large run you $10-$20. 
 
