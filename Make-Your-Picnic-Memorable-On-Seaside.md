@@ -1,0 +1,11 @@
+![](http://floatingmats.com/wp-content/uploads/2018/07/floating-mats-water-float-mats-float-pad.png)
+
+
+Summers are the right time for outdoor picnics, especially to the beaches, lakes or rivers. Making fun with water fills the heart and soul with pleasure. People love to swim for deep enjoyment. Those who cannot swim enjoy the water by using floating tubes, life jacket and boats. The least form of enjoying the water is sitting or lying on the beach sand and see the tides. But the common thing is that everyone wants to enjoy the water in any form. Whenever you plan a picnic at the beach or lake, don’t forget to take your water mat with you. The latest accessory for enjoying in water. 
+
+The water mats are thick vinyl sheets that do not sink in water. These mats are available in a variety of sizes and capacities and individuals can choose the suitable one for them. Enjoy the royal feeling with a floating mat at your seaside picnic. Instead of taking your outdoor chairs or extra sheets for enjoying the sunbath on the beach, try these floating mats that can be used on the sea surface and seashore as well. By using water mats, you can take a sunbath while floating on the water surface. Their weight holding capacity allows you to enjoy with your friends and family on a single floating mat. 
+
+These mats are produced by the heavy-duty foam or other polyvinyl materials that have high resistance for water. The holding an carrying of these mats for your picnics is much easier as compared to taking your small boat with you. It is easy to fold and tied up at the rooftop of even your little car. There is no need to arrange special transport measures for taking your floating mat to your picnic point or home. Its multi-dimensional use and ease of mobility make it favourite for your seaside picnic or outing plans near any water source.  a
+
+Durability and strength of [floating mats](http://floatingmats.com/) allow you not only floating on the water surface but also for different activities that you can perform on your home floor or seashore. It does not remain dry in water. Its wetness and the proper amount of water on the mat give you a pleasant and relaxed feeling that makes your summer seaside trip an amazing and memorable. You’ll never forget the fun making with friends on floating mats.  
+
