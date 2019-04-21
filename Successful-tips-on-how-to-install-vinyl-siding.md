@@ -13,4 +13,4 @@ You must check the free movement in your vinyl siding panels after installation 
 Use crimping tools and clips to ensure safety after the sidings is fixed.
 How to install vinyl siding after this can be simple procedure. You just need to try your hands once over it. Vinyl sidings are easy to be installed in mobile homes, houses and park models, sheds and many more constructive structures. These are maintenance free sidings which is the highlighting feature. Any home improvement experts can do installing vinyl sidings but now you can also with above steps
 
-This detailed article was sponsored by Diversified Construction & Remodeling. It is the construction and remodeling company that provides the [viny siding](https://www.dcroklahoma.com) services for homes in Tulsa, Oklahoma.
+This detailed article was sponsored by Diversified Construction & Remodeling. It is the construction and remodeling company that provides the [vinyl siding](https://www.dcroklahoma.com) services for homes in Tulsa, Oklahoma.
