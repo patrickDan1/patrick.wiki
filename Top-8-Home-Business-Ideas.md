@@ -1,4 +1,5 @@
 ![](http://ramiberacha.com/wp-content/uploads/Rami-Beracha-2.jpg)
+
 Hello, this is an interview with Rami Beracha, who founded Sosa and invested in a lot of start-ups.
 He has chosen the top 8 best home business ideas according to his choice and because he knows these methods very well.
 
